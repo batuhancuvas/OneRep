@@ -1,0 +1,4 @@
+/build
+
+# Firebase config (contains sensitive info)
+google-services.json

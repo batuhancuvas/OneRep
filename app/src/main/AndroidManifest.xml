@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OneRep">
+        <activity android:name=".CreateNutritionActivity" android:exported="false"
+            android:parentActivityName=".NutritionActivity" />
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WorkoutActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".NutritionActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".PRActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false"
+            android:parentActivityName=".ProfileActivity" />
+        <activity
+            android:name=".CreateWorkoutActivity"
+            android:exported="false"
+            android:parentActivityName=".WorkoutActivity" />
+        <activity
+            android:name=".AIWorkoutActivity"
+            android:exported="false"
+            android:parentActivityName=".WorkoutActivity" />
+        <activity
+            android:name=".MyWorkoutsActivity"
+            android:exported="false"
+            android:parentActivityName=".WorkoutActivity" />
+        <activity
+            android:name=".BodyFatActivity"
+            android:exported="false"
+            android:parentActivityName=".NutritionActivity" />
+        <activity
+            android:name=".TDEEActivity"
+            android:exported="false"
+            android:parentActivityName=".NutritionActivity" />
+        <activity
+            android:name=".FoodSearchActivity"
+            android:exported="false"
+            android:parentActivityName=".NutritionActivity" />
+        <activity
+            android:name=".AINutritionActivity"
+            android:exported="false"
+            android:parentActivityName=".NutritionActivity" />
+        <activity
+            android:name=".MyNutritionPlansActivity"
+            android:exported="false"
+            android:parentActivityName=".NutritionActivity" />
+        <activity
+            android:name=".DaySelectionActivity"
+            android:exported="false"
+            android:parentActivityName=".CreateWorkoutActivity" />
+        <activity
+            android:name=".ExerciseDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".DaySelectionActivity" />
+        <activity
+            android:name=".AddPRActivity"
+            android:exported="false"
+            android:parentActivityName=".PRActivity" />
+
+        <activity
+            android:name=".MyRecordsActivity"
+            android:exported="false"
+            android:parentActivityName=".PRActivity" />
+    </application>
+
+</manifest>
